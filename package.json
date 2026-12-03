@@ -30,7 +30,7 @@
     "@nestjs/swagger": "^8.1.1",
     "@types/aws-lambda": "^8.10.149",
     "aws-serverless-express": "^3.4.0",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "class-validator": "^0.14.1",
     "mongoose": "^8.14.0",
     "passport": "^0.7.0",
